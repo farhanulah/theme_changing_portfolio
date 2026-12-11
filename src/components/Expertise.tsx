@@ -9,9 +9,9 @@ const byId = (id: string) => skillCategories.find((c) => c.id === id)?.skills ??
 const ORBITS = (() => {
   const seen = new Set<string>();
   return [
-    ['languages', 'ai'],
-    ['frontend', 'backend'],
-    ['databases', 'tools'],
+    ['design', 'video'],
+    ['office', 'inventory'],
+    ['languages', 'tools'],
   ].map((ids) => ids.flatMap(byId).filter((s) => !seen.has(s) && (seen.add(s), true)));
 })();
 import SectionLabel from './ui/SectionLabel';

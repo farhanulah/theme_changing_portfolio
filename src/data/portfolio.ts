@@ -1,54 +1,62 @@
 /**
- * Every fact on this site comes from Sushmita_Dasari_Resume.pdf.
- * Edit here and the whole site follows. Don't add anything the resume doesn't support.
+ * Farhan Ullah — portfolio data.
+ * Edit here and the whole site follows. No CNIC, date of birth or home
+ * address belongs in this file: this repo is public.
+ * Based on the theme-changing portfolio template by Sushmita Dasari
+ * (github.com/Sushmitadasari/theme_changing_portfolio), adapted for Farhan.
  */
 
+import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage } from './assets';
+import { cvDataUri } from './cv';
+
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  name: 'Sushmita Dasari',
-  first: 'Sushmita',
-  email: 'sushmitadasari17@gmail.com',
-  location: 'Surampalem, Andhra Pradesh',
-  timezone: 'Asia/Kolkata',
+  fullName: 'Farhan Ullah',
+  name: 'Farhan Ullah',
+  first: 'Farhan',
+  email: 'fk402273@gmail.com',
+  phone: '03149394255',
+  location: 'Mardan, Pakistan',
+  timezone: 'Asia/Karachi',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://www.linkedin.com/in/farhan-ullah-2aa163177',
+    github: 'https://github.com/farhanulah',
+    portfolio: 'https://farhan-ullah-portfolio.vercel.app',
   },
-  resume: '/assets/Sushmita_Dasari_Resume.pdf',
+  resume: cvDataUri,
   portrait: {
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    width: 1100,
-    height: 1034,
-    alt: 'Portrait of Sushmita Dasari',
+    src: portrait,
+    srcSet: '',
+    width: 768,
+    height: 996,
+    alt: 'Portrait of Farhan Ullah',
   },
-  /** Rotating hero designations — each one is backed by the resume. */
-  roles: ['Full-Stack Developer', 'AI & ML Engineer in the making', 'Java Developer', 'Problem Solver'],
+  /** Rotating hero designations. */
+  roles: ['Graphic Designer', 'Computer Operator', 'Data Entry Specialist', 'Video Editor'],
   availability: 'Open to opportunities',
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
+  interests: ['Logo Design', 'Social Media Design', 'Video Editing', 'Data & Operations'],
 };
 
 export const stats = [
-  { value: 9.1, decimals: 2, suffix: '', label: 'CGPA, B.Tech AI & ML' },
-  { value: 850, decimals: 0, suffix: '+', label: 'DSA problems solved' },
-  { value: 16, decimals: 0, suffix: '', label: 'Industry certifications' },
-  { value: 1, decimals: 0, suffix: ' yr', label: 'Full-stack training' },
+  { value: 3, decimals: 0, suffix: ' yrs', label: 'Graphic design, TechGeeks' },
+  { value: 2, decimals: 0, suffix: ' yrs', label: 'Storekeeper, SAP ERP Lahore' },
+  { value: 41, decimals: 0, suffix: ' WPM', label: 'Typing speed, English & Urdu' },
+  { value: 4, decimals: 0, suffix: '', label: 'Sample logo concepts below' },
 ];
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'B.Tech, Artificial Intelligence & Machine Learning',
-    period: 'Oct 2023 — Present',
-    score: 'CGPA 9.10',
+    school: 'Ansi Degree College, Mardan',
+    place: 'Mardan',
+    degree: 'DAE, Civil Engineering',
+    period: '2018 — 2020',
+    score: 'Grade B',
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP, MPC',
-    period: 'Jun 2021 — May 2023',
-    score: '925 / 1000',
+    school: 'GTVC (Boys), Mardan',
+    place: 'Mardan',
+    degree: 'Diploma in Information Technology (DIT)',
+    period: '2018 — 2019',
+    score: 'Grade A',
   },
 ];
 
@@ -56,50 +64,50 @@ export type SkillCategory = { id: string; index: string; title: string; blurb: s
 
 export const skillCategories: SkillCategory[] = [
   {
-    id: 'languages',
+    id: 'design',
     index: '01',
-    title: 'Languages',
-    blurb: 'Java is home base. Python for AI work, C and C++ for the fundamentals.',
-    skills: ['Java', 'Python', 'C', 'C++', 'JavaScript', 'SQL'],
+    title: 'Graphic Design',
+    blurb: 'Logos, social media posts and thumbnails that get noticed.',
+    skills: ['Adobe Photoshop', 'Adobe Illustrator', 'Logo Design', 'Social Media Posts', 'YouTube Thumbnails'],
   },
   {
-    id: 'frontend',
+    id: 'video',
     index: '02',
-    title: 'Frontend',
-    blurb: 'Responsive interfaces built with React and the core web platform.',
-    skills: ['React', 'JavaScript', 'HTML', 'CSS'],
+    title: 'Video Editing',
+    blurb: 'Short-form reels and edits with clean cuts and captions.',
+    skills: ['CapCut', 'Reels Editing', 'Captions', 'Motion Text'],
   },
   {
-    id: 'backend',
+    id: 'office',
     index: '03',
-    title: 'Backend',
-    blurb: 'Service-oriented Node.js backends with secure, well-shaped APIs.',
-    skills: ['Node.js', 'Express.js', 'REST APIs', 'Microservices', 'JWT Auth', 'RBAC'],
+    title: 'Office & Data',
+    blurb: 'Fast, accurate data entry and day-to-day computer operations.',
+    skills: ['MS Office', 'MS Excel', 'Data Entry', 'Typing 41 WPM', 'InPage Urdu'],
   },
   {
-    id: 'databases',
+    id: 'inventory',
     index: '04',
-    title: 'Databases',
-    blurb: 'Relational and document stores, designed with indexing and normalization in mind.',
-    skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'Indexing', 'Normalization'],
+    title: 'Inventory & Store',
+    blurb: 'Two years keeping store records straight in SAP ERP.',
+    skills: ['SAP ERP', 'Storekeeping', 'Inventory Records', 'Stock Control'],
   },
   {
-    id: 'ai',
+    id: 'languages',
     index: '05',
-    title: 'AI & Machine Learning',
-    blurb: 'An AIML degree, put to work on LLM-powered document intelligence.',
-    skills: ['Machine Learning', 'Deep Learning', 'NLP', 'LLMs', 'Python'],
+    title: 'Languages',
+    blurb: 'Pashto at home, Urdu everywhere, English for work.',
+    skills: ['Pashto', 'Urdu', 'English'],
   },
   {
     id: 'tools',
     index: '06',
-    title: 'Tools & Cloud',
-    blurb: 'Containerised, versioned and ready to deploy.',
-    skills: ['Docker', 'Docker Compose', 'Git', 'GitHub', 'Postman', 'AWS', 'Azure'],
+    title: 'Tools',
+    blurb: 'The everyday toolkit, ready to go.',
+    skills: ['Photoshop', 'Illustrator', 'CapCut', 'Excel', 'GitHub'],
   },
 ];
 
-export const fundamentals = ['DSA', 'Operating Systems', 'Computer Networks', 'DBMS', 'OOP', 'Collections', 'Multithreading'];
+export const fundamentals = ['Logo Design', 'Brand Identity', 'Data Accuracy', 'Inventory Control', 'Fast Turnaround'];
 
 export type Metric = { value: string; label: string };
 export type Project = {
@@ -115,77 +123,111 @@ export type Project = {
   metrics: Metric[];
   github?: string;
   live?: string;
+  image?: string;
   motif: 'scan' | 'flow' | 'tenants';
 };
 
+const logoProject = (
+  id: string,
+  index: string,
+  title: string,
+  kind: string,
+  summary: string,
+  image: string,
+): Project => ({
+  id,
+  index,
+  title,
+  year: '2026',
+  kind,
+  summary,
+  stack: ['Adobe Illustrator', 'Adobe Photoshop', 'Logo Design'],
+  contribution: [
+    'Designed a free sample logo concept to show the business a fresh identity direction.',
+    'Delivered as a clean presentation board the owner can judge at a glance.',
+  ],
+  features: ['Sample concept', 'Presentation board', 'Vector-ready direction'],
+  metrics: [
+    { value: '1', label: 'Logo concept' },
+    { value: '2026', label: 'Designed' },
+  ],
+  image,
+  motif: 'scan',
+});
+
 export const projects: Project[] = [
+  logoProject(
+    'runera-uk',
+    '01',
+    'Runera UK — Logo Concept',
+    'Logo Design · Sample',
+    'A sample logo concept for Runera UK, a cleaning-team scheduling and job-management service.',
+    logo_runera,
+  ),
+  logoProject(
+    'cat-cafe-london',
+    '02',
+    'Cat Cafe London — Logo Concept',
+    'Logo Design · Sample',
+    'A friendly sample logo concept for a London cat cafe.',
+    logo_catCafe,
+  ),
+  logoProject(
+    'cafe-lido',
+    '03',
+    'Cafe Lido — Logo Concept',
+    'Logo Design · Sample',
+    'A sample logo concept for Cafe Lido with a relaxed, classic feel.',
+    logo_cafeLido,
+  ),
+  logoProject(
+    'carthage-lounge',
+    '04',
+    'Carthage Lounge — Logo Concept',
+    'Logo Design · Sample',
+    'A sample logo concept for Carthage Lounge, Cricklewood, London.',
+    logo_carthage,
+  ),
   {
-    id: 'policyguard-ai',
-    index: '01',
-    title: 'PolicyGuard AI',
+    id: 'goggles-store',
+    index: '05',
+    title: 'Farhan Goggles Store',
     year: '2026',
-    kind: 'AI · NLP · LLM',
+    kind: 'Web Store · Live',
     summary:
-      'An AI-powered policy analysis platform that reads dense policy documents and answers questions about them — on the web, in a browser extension, on mobile and on desktop.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
+      'A live online goggles store with a black-and-gold design, product catalogue and owner login.',
+    stack: ['Web Design', 'Photoshop', 'CapCut'],
     contribution: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
+      'Built and launched a complete online store, from product photos to the live site.',
+      'Keeps the catalogue updated and the store running day to day.',
     ],
-    features: ['LLM-based Q&A', 'Key-information extraction', '10+ document types', 'Four client platforms'],
+    features: ['Live store', 'Product catalogue', 'Owner login'],
     metrics: [
-      { value: '500+', label: 'Policy documents processed' },
-      { value: '92%', label: 'Accuracy' },
-      { value: '60%', label: 'Less manual review time' },
-      { value: '45%', label: 'Faster decisions' },
+      { value: 'Live', label: 'farhan-goggles-store.vercel.app' },
+      { value: '2026', label: 'Launched' },
     ],
-    // Repo on the resume (github.com/Sushmitadasari/PolicyGuard-AI) is private for now — add `github` once public.
-    motif: 'scan',
-  },
-  {
-    id: 'payment-gateway',
-    index: '02',
-    title: 'Payment Gateway System',
-    year: '2026',
-    kind: 'Full-Stack · Fintech · Microservices',
-    summary:
-      'A full-stack UPI and card payment gateway built around a strict payment state machine, packaged as Dockerized microservices.',
-    stack: ['Node.js', 'Express', 'PostgreSQL', 'React', 'Docker'],
-    contribution: [
-      'Built a full-stack UPI & card payment gateway processing 1,000+ transactions at 99.8% uptime with a strict payment state machine (processing → success / failed).',
-      'Dockerized the microservice architecture, cutting deployment setup by 70%; backend optimizations reduced API response time by 40% and tripled throughput under load.',
-    ],
-    features: ['UPI & card payments', 'Strict state machine', 'Dockerized microservices', 'Load-tuned backend'],
-    metrics: [
-      { value: '1,000+', label: 'Transactions processed' },
-      { value: '99.8%', label: 'Uptime' },
-      { value: '40%', label: 'Faster API responses' },
-      { value: '3×', label: 'Throughput under load' },
-    ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
+    github: 'https://github.com/farhanulah/farhan-goggles-store',
+    live: 'https://farhan-goggles-store.vercel.app',
     motif: 'flow',
   },
   {
-    id: 'multi-tenant-saas',
-    index: '03',
-    title: 'Multi-Tenant SaaS Platform',
+    id: 'visa-agency-suite',
+    index: '06',
+    title: 'Visa Agency Suite',
     year: '2026',
-    kind: 'SaaS · Security · DevOps',
+    kind: 'Desktop Software · Office',
     summary:
-      'Shared-database multi-tenancy with strict tenant isolation, four levels of role-based access, and a one-command deployment.',
-    stack: ['Node.js', 'React', 'PostgreSQL', 'Docker Compose'],
+      'Desktop software for a visa agency office: candidate records, accounts and automatic backups.',
+    stack: ['MS Office', 'Data Entry', 'Computer Operations'],
     contribution: [
-      'Architected shared-database multi-tenancy for 50+ concurrent tenants with strict tenant_id isolation and 4-level JWT/RBAC, achieving zero unauthorized-access incidents across 200+ users.',
-      'Implemented Docker Compose one-command deployment, reducing environment setup time from 45 minutes to under 2 minutes.',
+      'Designed the workflow around real office use: candidate files, accounts and safe backups.',
+      'Used daily at the agency where Farhan works as Computer Operator.',
     ],
-    features: ['tenant_id isolation', '4-level JWT / RBAC', 'One-command deploy', '50+ concurrent tenants'],
+    features: ['Candidate records', 'Accounts', 'Auto backup'],
     metrics: [
-      { value: '50+', label: 'Concurrent tenants' },
-      { value: '200+', label: 'Users' },
-      { value: '0', label: 'Unauthorized-access incidents' },
-      { value: '<2 min', label: 'Setup, down from 45' },
+      { value: 'v3', label: 'Current version' },
+      { value: 'Daily', label: 'In office use' },
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
     motif: 'tenants',
   },
 ];
@@ -194,32 +236,52 @@ export type TimelineItem = { period: string; title: string; org: string; place?:
 
 export const timeline: TimelineItem[] = [
   {
-    period: 'May 2025 — Jun 2026',
-    title: 'Full-Stack Development Trainee',
-    org: 'Technical Hub Pvt Ltd',
-    place: 'Surampalem, AP',
+    period: '2025 — Present',
+    title: 'Computer Operator',
+    org: 'New Techni Test & Technical Training Center',
+    place: 'Mardan',
     kind: 'Work',
     points: [
-      'Completed one year of intensive Full-Stack Development training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive, functional web applications — user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications with version control, debugging, and end-to-end development practices.',
+      'Day-to-day computer operations for a visa and technical training agency.',
+      'Candidate records, documentation and office data handling.',
     ],
   },
   {
-    period: 'Oct 2023 — Present',
-    title: 'B.Tech, Artificial Intelligence & Machine Learning',
-    org: 'Aditya Engineering College',
-    place: 'Surampalem',
-    kind: 'Education',
-    points: ['CGPA 9.10.', 'AIML Branch Topper with a 9.24 SGPA for the semester.'],
+    period: '2022 — 2024',
+    title: 'Storekeeper (SAP ERP)',
+    org: 'Habibi / Salt\u2019n Pepper',
+    place: 'Lahore',
+    kind: 'Work',
+    points: [
+      'Two years of storekeeping with inventory records maintained in SAP ERP.',
+      'Stock receiving, issuing and record accuracy.',
+    ],
   },
   {
-    period: 'Jun 2021 — May 2023',
-    title: 'Intermediate, MPC',
-    org: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
+    period: '2018 — 2021',
+    title: 'Graphic Designer',
+    org: 'TechGeeks',
+    kind: 'Work',
+    points: [
+      'Three years designing for clients: logos, social media posts and marketing material.',
+      'Worked on Fiverr and Upwork projects with the team.',
+    ],
+  },
+  {
+    period: '2018 — 2020',
+    title: 'DAE, Civil Engineering',
+    org: 'Ansi Degree College',
+    place: 'Mardan',
     kind: 'Education',
-    points: ['BIEAP — scored 925 / 1000.'],
+    points: ['Diploma of Associate Engineering, KP Board of Technical Education Peshawar.'],
+  },
+  {
+    period: '2018 — 2019',
+    title: 'Diploma in Information Technology',
+    org: 'GTVC (Boys)',
+    place: 'Mardan',
+    kind: 'Education',
+    points: ['One-year DIT, Grade A.'],
   },
 ];
 
@@ -227,57 +289,30 @@ export type Recognition = { title: string; org: string; detail: string; kind: st
 
 export const recognitions: Recognition[] = [
   {
-    title: 'Tech Fellow',
-    org: 'AlgoUniversity',
-    kind: 'Fellowship',
-    detail: 'Selected through competitive national selection — advanced DSA, algorithm optimization, and competitive coding.',
+    title: 'Graphic Designer & Data Entry Specialist',
+    org: 'Fiverr — FixLancer',
+    kind: 'Freelance',
+    detail: 'Logo design, social media posts, thumbnails and data entry gigs for international clients.',
   },
   {
-    title: 'Semi-Finalist',
-    org: 'Flipkart GRiD 7.0',
-    kind: 'Hackathon',
-    detail: 'Competed among top national engineering talent.',
-    link: 'https://drive.google.com/file/d/16pXA2hssyJqlYMr27wfi6U4bjKDLvh9f/view?usp=drive_link',
+    title: 'Typing 41 WPM',
+    org: 'English & Urdu / InPage',
+    kind: 'Skill',
+    detail: 'Fast, accurate typing for data entry and documentation work.',
   },
   {
-    title: 'AIML Branch Topper',
-    org: 'Aditya Engineering College',
-    kind: 'Academic',
-    detail: '9.24 SGPA for the semester.',
-  },
-  {
-    title: '850+ problems solved',
-    org: 'LeetCode · GFG · CodeChef',
-    kind: 'Competitive coding',
-    detail: 'LeetCode 350+ (peak rating 1442) · GFG 300+ (rating 1436) · CodeChef 200+.',
-  },
-  {
-    title: '5-star badges',
-    org: 'HackerRank',
-    kind: 'Competitive coding',
-    detail: 'Five stars in C, Python, Java, and SQL.',
+    title: 'SAP ERP Storekeeping',
+    org: 'Lahore, 2022 — 2024',
+    kind: 'Experience',
+    detail: 'Two years of inventory and store records in SAP.',
   },
 ];
 
 export type Certification = { issuer: string; name: string; link: string };
 
 export const certifications: Certification[] = [
-  { issuer: 'AWS', name: 'AWS Certified AI Practitioner', link: 'https://drive.google.com/file/d/1h8e5p0a9T6f5gBaOP2ROfwWHZfkkspGn/view?usp=drive_link' },
-  { issuer: 'AWS', name: 'AWS Academy Graduate — Cloud Foundations', link: 'https://www.credly.com/badges/2d4810f9-3dbe-444d-99b9-61312ea5e7df/public_url' },
-  { issuer: 'MongoDB', name: 'MongoDB Certified Associate Developer', link: 'https://www.credly.com/badges/fd3362bd-743a-4c4d-a68e-b1fdc5d46811/public_url' },
-  { issuer: 'GitHub', name: 'GitHub Foundations', link: 'https://drive.google.com/file/d/1o0fkCAMRWTg1oMwxlqu6t6wnOpBv66Vq/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Java Certified Foundations Associate', link: 'https://drive.google.com/file/d/1g-yyceHtLg_k2RWiOIJqH0MMcGlaH90P/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Oracle Certified Foundations Associate — Database', link: 'https://drive.google.com/file/d/10-DzabbcH2vHrI6bAohoT8czKRZMa2kV/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Database Management System', link: 'https://drive.google.com/file/d/1MqkJHchXeaGD4S8mzPmEGxEYddAsxAjN/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Fundamentals of Artificial Intelligence', link: 'https://drive.google.com/file/d/1GqyUQ-lrE-bHaN457t6fIdssgGG4HMXf/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Deep Learning', link: 'https://drive.google.com/file/d/1PWSRP5SQDPzkoTCF3A24eIJoSpTwgsff/view?usp=sharing' },
-  { issuer: 'Pearson', name: 'IT Specialist — HTML and CSS', link: 'https://www.credly.com/badges/e4a55298-e396-41d8-a032-283aafe9fab7/public_url' },
-  { issuer: 'Cisco', name: 'HTML Essentials', link: 'https://www.credly.com/badges/eb27ca95-3b2a-4948-bef9-0385d1d49055/public_url' },
-  { issuer: 'Cisco', name: 'CSS Essentials', link: 'https://www.credly.com/badges/3b37497f-6a61-4889-af3c-ed337a460a0b/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 1', link: 'https://www.credly.com/badges/9cdd4d55-6ecc-463f-b254-811ccdd0539c/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 2', link: 'https://www.credly.com/badges/0e1b036e-4318-4c8e-b750-2aca77314442/public_url' },
-  { issuer: 'Cisco', name: 'Python Essentials 1', link: 'https://www.credly.com/badges/0e21e3eb-d8ef-4770-95d7-dcbd6f8696b1/public_url' },
-  { issuer: 'Udemy', name: 'Microsoft Azure Hands-On (AZ-900, AZ-104, AZ-305)', link: 'https://drive.google.com/file/d/1KrXClhY0nJ3Acxs7DioNf4Q1rpaMvgPT/view?usp=sharing' },
+  { issuer: 'KP BTE Peshawar', name: 'DAE Civil Engineering (2020)', link: 'https://farhan-ullah-portfolio.vercel.app' },
+  { issuer: 'KP BTE Peshawar', name: 'Diploma in Information Technology (2019)', link: 'https://farhan-ullah-portfolio.vercel.app' },
 ];
 
 export const navItems = [
@@ -291,8 +326,8 @@ export const navItems = [
 
 /** Which projects use a given skill — used by the Expertise section. */
 export function projectsUsing(skill: string): string[] {
-  const s = skill.toLowerCase().replace(/\.js$/, '');
+  const s = skill.toLowerCase();
   return projects
-    .filter((p) => p.stack.some((t) => t.toLowerCase().replace(/\.js$/, '') === s || (s === 'llms' && t === 'LLM') || (s === 'rest apis' && t === 'REST API') || (s === 'docker' && t.startsWith('Docker'))))
+    .filter((p) => p.stack.some((t) => t.toLowerCase().includes(s) || s.includes(t.toLowerCase())))
     .map((p) => p.title);
 }

@@ -55,12 +55,12 @@ function ProjectCard({ p, i, onOpen }: { p: Project; i: number; onOpen: () => vo
             onPointerLeave={onLeave}
             data-cursor="view"
             data-cursor-label="Open"
-            aria-label={`Open case study: ${p.title}`}
+            aria-label={`Open details: ${p.title}`}
             style={{ rotateX: srx, rotateY: sry, transformStyle: 'preserve-3d' }}
             className="group relative block aspect-[16/11] w-full overflow-hidden rounded-[3px] border border-line text-left"
           >
             <div className="absolute inset-0 transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.05]">
-              <ProjectVisual motif={p.motif} cover />
+              {p.image ? <img src={p.image} alt={p.title} className="h-full w-full object-cover" /> : <ProjectVisual motif={p.motif} cover />}
             </div>
             <motion.div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100" style={{ background: shine }} />
             <motion.div
@@ -68,7 +68,7 @@ function ProjectCard({ p, i, onOpen }: { p: Project; i: number; onOpen: () => vo
               className="pointer-events-none absolute top-0 left-0 hidden font-mono text-[10px] tracking-[0.2em] text-fg uppercase md:block"
               style={{ x: tagX, y: tagY, opacity: hover ? 1 : 0 }}
             >
-              <span className="ml-12 block translate-y-5 rounded-full border border-line bg-bg px-3 py-1.5 whitespace-nowrap">Open case study</span>
+              <span className="ml-12 block translate-y-5 rounded-full border border-line bg-bg px-3 py-1.5 whitespace-nowrap">Open details</span>
             </motion.div>
             <span className="absolute top-3 left-3 rounded-full border border-line bg-bg px-2.5 py-0.5 font-mono text-[10px] tracking-[0.18em] text-muted">
               {p.index}
@@ -96,7 +96,7 @@ function ProjectCard({ p, i, onOpen }: { p: Project; i: number; onOpen: () => vo
           </ul>
           <div className="mt-auto flex flex-wrap items-center gap-5 pt-6">
             <button type="button" onClick={onOpen} className="group inline-flex items-center gap-2 border-b border-fg pb-0.5 text-sm font-medium">
-              Case study
+              Details
               <ArrowRight size={14} className="transition-transform duration-500 group-hover:translate-x-1" />
             </button>
             {p.github ? (
@@ -168,7 +168,7 @@ function CaseStudy({ p, onClose, onNext }: { p: Project; onClose: () => void; on
       >
         <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-bg/90 px-4 py-4 backdrop-blur md:px-10">
           <span className="font-mono text-[11px] tracking-[0.2em] text-muted uppercase">
-            Case study {p.index} / 0{projects.length}
+            Details {p.index} / 0{projects.length}
           </span>
           <button ref={closeRef} type="button" onClick={onClose} aria-label="Close case study" className="grid h-10 w-10 place-items-center rounded-full border border-line transition-colors hover:bg-fg hover:text-bg">
             <X size={16} />
@@ -193,7 +193,7 @@ function CaseStudy({ p, onClose, onNext }: { p: Project; onClose: () => void; on
             <p className="mt-8 max-w-[52ch] text-[clamp(1.1rem,1.6vw,1.4rem)] leading-[1.45] text-muted">{p.summary}</p>
 
             <div className="mt-12 aspect-[16/9] overflow-hidden rounded-[3px] border border-line md:aspect-[21/9]">
-              <ProjectVisual motif={p.motif} cover />
+              {p.image ? <img src={p.image} alt={p.title} className="h-full w-full object-cover" /> : <ProjectVisual motif={p.motif} cover />}
             </div>
 
             <dl className="mt-14 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 md:grid-cols-4">
@@ -292,11 +292,11 @@ export default function Projects() {
         <div>
           <SectionLabel index="03">Selected projects</SectionLabel>
           <h2 id="projects-title" className="mt-6 text-[clamp(2rem,4vw,3.6rem)] leading-[0.98] font-medium tracking-[-0.045em]">
-            <SplitText text="Systems I've built" className="block" />
-            <SplitText text="and shipped." delay={0.12} className="block font-serif font-normal tracking-[-0.03em] italic" />
+            <SplitText text="Design work" className="block" />
+            <SplitText text="and projects." delay={0.12} className="block font-serif font-normal tracking-[-0.03em] italic" />
           </h2>
         </div>
-        <p className="max-w-[34ch] text-sm text-muted md:text-right">Three projects from 2026. Open any card for the full case study.</p>
+        <p className="max-w-[34ch] text-sm text-muted md:text-right">Sample logo concepts and live projects. Open any card for details.</p>
       </div>
 
       <ul className="grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3">

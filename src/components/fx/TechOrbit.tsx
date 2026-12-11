@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react';
 import { prefersReducedMotion } from '../../lib/theme';
+import { portrait } from '../../data/assets';
 
 /**
- * Sushmita stands at the centre of three tilted, gyroscope-like orbits of her skills.
+ * Farhan stands at the centre of three tilted, gyroscope-like orbits of his skills.
  *
  * — She faces you by default. Scrolling turns her (an 80-frame turntable cut from video);
  *   when scrolling stops she eases back round to face front.
@@ -13,7 +14,7 @@ import { prefersReducedMotion } from '../../lib/theme';
  * in every browser. Drag or arrow keys spin her too.
  */
 
-const SPRITE = { src: '/assets/spin-sprite.webp', frames: 80, cols: 10, fw: 300, fh: 830 };
+const SPRITE = { src: portrait, frames: 1, cols: 1, fw: 768, fh: 996 };
 const PERSPECTIVE = 1500;
 
 type Ring = {
@@ -310,7 +311,7 @@ export default function TechOrbit({ rings: groups }: { rings: string[][] }) {
       ref={stage}
       tabIndex={0}
       role="img"
-      aria-label={`Sushmita at the centre of three orbits of her skills: ${groups.flat().join(', ')}. Scroll, drag or use the arrow keys to turn her.`}
+      aria-label={`Farhan at the centre of three orbits of his skills: ${groups.flat().join(', ')}.`}
       data-cursor="pull"
       data-cursor-label="Spin"
       className="orbit-stage relative h-[78svh] max-h-[760px] min-h-[520px] cursor-grab touch-pan-y overflow-hidden select-none active:cursor-grabbing md:h-[94svh] md:max-h-[980px] md:min-h-[640px]"

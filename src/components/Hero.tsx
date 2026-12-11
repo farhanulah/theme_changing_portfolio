@@ -10,7 +10,7 @@ import { useTheme } from '../lib/theme';
 import HeroVideo from './HeroVideo';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
-const NAME = 'SUSHMITA';
+const NAME = 'FARHAN';
 
 function RotatingRole({ start }: { start: boolean }) {
   const [i, setI] = useState(0);
@@ -46,7 +46,7 @@ function LocalTime() {
     const id = window.setInterval(tick, 15000);
     return () => window.clearInterval(id);
   }, []);
-  return <span className="tabular-nums">{t} IST</span>;
+  return <span className="tabular-nums">{t} PKT</span>;
 }
 
 export default function Hero({ ready }: { ready: boolean }) {
@@ -203,7 +203,7 @@ export default function Hero({ ready }: { ready: boolean }) {
 
         <motion.div style={{ y: textY, opacity: fade }} className="relative z-20 mt-8 md:mt-10 md:max-w-[46%] lg:max-w-[40%]">
           <motion.p {...fadeIn(0.7)} className="max-w-[36ch] text-[clamp(1.05rem,1.5vw,1.35rem)] leading-[1.4] tracking-[-0.015em] text-muted">
-            A developer who turns ideas into <span className="text-fg">digital experiences</span> — from LLM-powered platforms to payment systems.
+            A graphic designer and computer operator who turns ideas into <span className="text-fg">clean design</span> — logos, social media posts, reels and accurate data work.
           </motion.p>
 
           <motion.div {...fadeIn(0.9)} className="mt-8 flex flex-wrap items-center gap-3">
@@ -223,10 +223,10 @@ export default function Hero({ ready }: { ready: boolean }) {
             <Magnetic>
               <a
                 href={profile.resume}
-                download
+                download="Farhan_Ullah_Resume.pdf"
                 className="group inline-flex items-center gap-3 rounded-full border border-line bg-bg/70 px-6 py-3.5 text-sm font-medium backdrop-blur-sm transition-colors hover:border-fg"
               >
-                Download résumé
+                Download CV
                 <ArrowUpRight size={16} className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </Magnetic>
@@ -249,7 +249,7 @@ export default function Hero({ ready }: { ready: boolean }) {
           </span>
           Scroll to explore
         </button>
-        <span className="hidden sm:block">B.Tech AI &amp; ML · CGPA 9.10</span>
+        <span className="hidden sm:block">DAE Civil · DIT · Mardan, Pakistan</span>
         <LocalTime />
       </motion.div>
     </section>

@@ -6,7 +6,7 @@ import SectionLabel from './ui/SectionLabel';
 import Reveal from './ui/Reveal';
 
 const STATEMENT =
-  'I study Artificial Intelligence & Machine Learning and build full-stack products — LLM-driven document intelligence, payment rails with strict state machines, and SaaS platforms that keep every tenant in its own lane.';
+  'I design logos and social media that people remember, edit reels that hold attention, and keep office data and store records accurate — design sense with an operator’s discipline.';
 
 /** Oversized statement whose words light up as you scroll past — like a lamp warming up. */
 function ScrubStatement() {
@@ -32,7 +32,7 @@ function ScrubStatement() {
   return (
     <p ref={ref} className="text-[clamp(1.9rem,4.6vw,4.4rem)] leading-[1.06] font-medium tracking-[-0.045em]" aria-label={STATEMENT}>
       {STATEMENT.split(' ').map((w, i) => (
-        <span key={i} data-w aria-hidden="true" className={/LLM|payment|SaaS/.test(w) ? 'font-serif font-normal tracking-[-0.02em] italic' : ''}>
+        <span key={i} data-w aria-hidden="true" className={/logos|reels|accurate/.test(w) ? 'font-serif font-normal tracking-[-0.02em] italic' : ''}>
           {w}{' '}
         </span>
       ))}
