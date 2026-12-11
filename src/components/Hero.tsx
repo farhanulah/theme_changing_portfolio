@@ -239,7 +239,7 @@ export default function Hero({ ready }: { ready: boolean }) {
         </motion.div>
 
         {/* Mobile film: full width under the intro */}
-        {!desktop && <div className="relative z-10 -mx-4 mt-10 h-[min(78svh,140vw)]">{film}</div>}
+        {!desktop && <div className="relative z-10 -mx-4 mt-10 h-[min(64svh,190vw)]">{film}</div>}
       </div>
 
       <motion.div
