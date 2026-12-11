@@ -1,7 +1,7 @@
-import { cvDataUri } from '../data/cv';
-
-/** Download the CNIC-free public CV via a Blob URL (data-URI downloads fail on mobile Safari). */
-export function downloadCv() {
+/** Download the CNIC-free public CV. The PDF data loads only on click,
+ *  so it never slows the first page load. */
+export async function downloadCv() {
+  const { cvDataUri } = await import('../data/cv');
   const base64 = cvDataUri.split(',')[1] ?? '';
   const bytes = atob(base64);
   const buf = new Uint8Array(bytes.length);

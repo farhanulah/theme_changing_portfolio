@@ -7,7 +7,6 @@
  */
 
 import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage, certDae, certDit, certSsc, certNavttc, certAmazone, certSports } from './assets';
-import { cvDataUri } from './cv';
 
 export const profile = {
   fullName: 'Farhan Ullah',
@@ -22,7 +21,7 @@ export const profile = {
     github: 'https://github.com/farhanulah',
     portfolio: 'https://farhan-ullah-portfolio.vercel.app',
   },
-  resume: cvDataUri,
+  resume: '#download-cv',
   portrait: {
     src: portrait,
     srcSet: '',

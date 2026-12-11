@@ -14,6 +14,7 @@ export default function HeroVideo({ play }: { play: boolean }) {
       <motion.img
         src={portrait}
         alt="Farhan Ullah"
+        fetchPriority="high"
         className="relative max-h-full w-auto object-contain object-bottom"
         style={{
           opacity: play ? 1 : 0,
