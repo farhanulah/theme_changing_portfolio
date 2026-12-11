@@ -6,7 +6,7 @@
  * (github.com/Sushmitadasari/theme_changing_portfolio), adapted for Farhan.
  */
 
-import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage, certDae, certDit, certSsc, certNavttc, certAmazone, certSports } from './assets';
+import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage, logo_newtechniFlat, logo_newtechniMetallic, certDae, certDit, certSsc, certNavttc, certAmazone, certSports } from './assets';
 
 export const profile = {
   fullName: 'Farhan Ullah',
@@ -123,6 +123,7 @@ export type Project = {
   github?: string;
   live?: string;
   image?: string;
+  images?: string[];
   motif: 'scan' | 'flow' | 'tenants';
 };
 
@@ -155,9 +156,31 @@ const logoProject = (
 });
 
 export const projects: Project[] = [
+  {
+    id: 'new-techni-test-logo',
+    index: '01',
+    title: 'New Techni Test — Logo Design',
+    year: '2026',
+    kind: 'Logo Design · Agency',
+    summary:
+      'Logo designed for New Techni Test & Technical Training Center, Mardan — a gear badge with crossed tools, in flat blue and metallic 3D versions.',
+    stack: ['Adobe Illustrator', 'Adobe Photoshop', 'Logo Design'],
+    contribution: [
+      'Designed the agency logo: a gear ring with hammer, wrench and screwdriver for the technical training identity.',
+      'Delivered two versions — a clean flat blue mark for print and documents, and a metallic 3D version for display use.',
+    ],
+    features: ['Flat blue version', 'Metallic 3D version', 'Gear + tools badge'],
+    metrics: [
+      { value: '2', label: 'Logo versions' },
+      { value: '2026', label: 'Designed' },
+    ],
+    image: logo_newtechniFlat,
+    images: [logo_newtechniFlat, logo_newtechniMetallic],
+    motif: 'scan',
+  },
   logoProject(
     'runera-uk',
-    '01',
+    '02',
     'Runera UK — Logo Concept',
     'Logo Design · Sample',
     'A sample logo concept for Runera UK, a cleaning-team scheduling and job-management service.',
@@ -165,7 +188,7 @@ export const projects: Project[] = [
   ),
   logoProject(
     'cat-cafe-london',
-    '02',
+    '03',
     'Cat Cafe London — Logo Concept',
     'Logo Design · Sample',
     'A friendly sample logo concept for a London cat cafe.',
@@ -173,7 +196,7 @@ export const projects: Project[] = [
   ),
   logoProject(
     'cafe-lido',
-    '03',
+    '04',
     'Cafe Lido — Logo Concept',
     'Logo Design · Sample',
     'A sample logo concept for Cafe Lido with a relaxed, classic feel.',
@@ -181,7 +204,7 @@ export const projects: Project[] = [
   ),
   logoProject(
     'carthage-lounge',
-    '04',
+    '05',
     'Carthage Lounge — Logo Concept',
     'Logo Design · Sample',
     'A sample logo concept for Carthage Lounge, Cricklewood, London.',
@@ -189,7 +212,7 @@ export const projects: Project[] = [
   ),
   {
     id: 'goggles-store',
-    index: '05',
+    index: '06',
     title: 'Farhan Goggles Store',
     year: '2026',
     kind: 'Web Store · Live',
@@ -211,7 +234,7 @@ export const projects: Project[] = [
   },
   {
     id: 'visa-agency-suite',
-    index: '06',
+    index: '07',
     title: 'Visa Agency Suite',
     year: '2026',
     kind: 'Desktop Software · Office',

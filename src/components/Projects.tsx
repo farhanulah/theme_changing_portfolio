@@ -183,9 +183,19 @@ function CaseStudy({ p, onClose, onNext }: { p: Project; onClose: () => void; on
             </h2>
             <p className="mt-8 max-w-[52ch] text-[clamp(1.1rem,1.6vw,1.4rem)] leading-[1.45] text-muted">{p.summary}</p>
 
-            <div className="mt-12 aspect-[16/9] overflow-hidden rounded-[3px] border border-line md:aspect-[21/9]">
-              {p.image ? <img src={p.image} alt={p.title} loading="lazy" decoding="async" className="h-full w-full bg-white object-contain p-8" /> : <ProjectVisual motif={p.motif} cover />}
-            </div>
+            {p.images && p.images.length > 1 ? (
+              <div className="mt-12 grid gap-4 sm:grid-cols-2">
+                {p.images.map((src, i) => (
+                  <div key={src} className="aspect-square overflow-hidden rounded-[3px] border border-line">
+                    <img src={src} alt={`${p.title} — version ${i + 1}`} loading="lazy" decoding="async" className="h-full w-full bg-white object-contain p-6" />
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="mt-12 aspect-[16/9] overflow-hidden rounded-[3px] border border-line md:aspect-[21/9]">
+                {p.image ? <img src={p.image} alt={p.title} loading="lazy" decoding="async" className="h-full w-full bg-white object-contain p-8" /> : <ProjectVisual motif={p.motif} cover />}
+              </div>
+            )}
 
             <dl className="mt-14 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 md:grid-cols-4">
               {p.metrics.map((m) => (
