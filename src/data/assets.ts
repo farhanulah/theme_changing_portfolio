@@ -1,6 +1,6 @@
 // Images live as separate files in public/img so the page loads fast;
 // browsers fetch each one only when needed and cache it on its own.
-export const portrait = '/img/portrait.svg';
+export const portrait = '/img/portrait-v10.svg';
 export const logo_runera = '/img/logo-runera.svg';
 export const logo_catCafe = '/img/logo-cat-cafe.svg';
 export const logo_cafeLido = '/img/logo-cafe-lido.svg';
