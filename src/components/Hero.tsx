@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useAnimationControls, useMotionValue, useReduc
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { profile } from '../data/portfolio';
 import { scrollToId } from '../lib/scroll';
+import { downloadCv } from '../lib/downloadCv';
 import Magnetic from './ui/Magnetic';
 import RotatingBadge from './fx/RotatingBadge';
 import DotField from './fx/DotField';
@@ -54,6 +55,9 @@ export default function Hero({ ready }: { ready: boolean }) {
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
   const filmY = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : 160]);
+  const filmX = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : -70]);
+  const filmRot = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : 32]);
+  const filmScale = useTransform(scrollYProgress, [0, 1], [1, reduce ? 1 : 0.92]);
   const nameX = useTransform(scrollYProgress, [0, 1], ['0%', reduce ? '0%' : '-18%']);
   const textY = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : -90]);
   const fade = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
@@ -145,7 +149,7 @@ export default function Hero({ ready }: { ready: boolean }) {
       {/* Desktop film: big, anchored to the floor, standing in front of the giant name */}
       {desktop && (
       <motion.div
-        style={{ y: filmY }}
+        style={{ y: filmY, x: filmX, rotateY: filmRot, scale: filmScale, transformPerspective: 1200 }}
         className="pointer-events-auto absolute right-[2vw] bottom-0 z-10 h-[calc(100svh-4.5rem)] max-h-[1040px] lg:right-[5vw]"
       >
         {film}
@@ -224,6 +228,7 @@ export default function Hero({ ready }: { ready: boolean }) {
               <a
                 href={profile.resume}
                 download="Farhan_Ullah_Resume.pdf"
+                onClick={(e) => { e.preventDefault(); downloadCv(); }}
                 className="group inline-flex items-center gap-3 rounded-full border border-line bg-bg/70 px-6 py-3.5 text-sm font-medium backdrop-blur-sm transition-colors hover:border-fg"
               >
                 Download CV

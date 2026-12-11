@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion';
-import { ArrowRight, ArrowUpRight, Github, Lock, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, X } from 'lucide-react';
 import { projects, type Project } from '../data/portfolio';
 import { lockScroll } from '../lib/scroll';
 import ProjectVisual from './ProjectVisual';
@@ -60,7 +60,7 @@ function ProjectCard({ p, i, onOpen }: { p: Project; i: number; onOpen: () => vo
             className="group relative block aspect-[16/11] w-full overflow-hidden rounded-[3px] border border-line text-left"
           >
             <div className="absolute inset-0 transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.05]">
-              {p.image ? <img src={p.image} alt={p.title} className="h-full w-full object-cover" /> : <ProjectVisual motif={p.motif} cover />}
+              {p.image ? <img src={p.image} alt={p.title} className="h-full w-full bg-white object-contain p-6" /> : <ProjectVisual motif={p.motif} cover />}
             </div>
             <motion.div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100" style={{ background: shine }} />
             <motion.div
@@ -99,15 +99,6 @@ function ProjectCard({ p, i, onOpen }: { p: Project; i: number; onOpen: () => vo
               Details
               <ArrowRight size={14} className="transition-transform duration-500 group-hover:translate-x-1" />
             </button>
-            {p.github ? (
-              <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg">
-                <Github size={14} /> Source
-              </a>
-            ) : (
-              <span className="inline-flex items-center gap-1.5 text-sm text-faint">
-                <Lock size={12} /> Private repo
-              </span>
-            )}
           </div>
         </div>
       </article>
@@ -193,7 +184,7 @@ function CaseStudy({ p, onClose, onNext }: { p: Project; onClose: () => void; on
             <p className="mt-8 max-w-[52ch] text-[clamp(1.1rem,1.6vw,1.4rem)] leading-[1.45] text-muted">{p.summary}</p>
 
             <div className="mt-12 aspect-[16/9] overflow-hidden rounded-[3px] border border-line md:aspect-[21/9]">
-              {p.image ? <img src={p.image} alt={p.title} className="h-full w-full object-cover" /> : <ProjectVisual motif={p.motif} cover />}
+              {p.image ? <img src={p.image} alt={p.title} className="h-full w-full bg-white object-contain p-8" /> : <ProjectVisual motif={p.motif} cover />}
             </div>
 
             <dl className="mt-14 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 md:grid-cols-4">
@@ -241,15 +232,6 @@ function CaseStudy({ p, onClose, onNext }: { p: Project; onClose: () => void; on
                   ))}
                 </ul>
                 <div className="mt-10 flex flex-wrap gap-3">
-                  {p.github ? (
-                    <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-fg px-5 py-3 text-sm font-medium text-bg">
-                      <Github size={15} /> View on GitHub <ArrowUpRight size={14} />
-                    </a>
-                  ) : (
-                    <span className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-3 text-sm text-muted">
-                      <Lock size={14} /> Repository is private for now
-                    </span>
-                  )}
                   {p.live && (
                     <a href={p.live} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-3 text-sm">
                       Live site <ArrowUpRight size={14} />
@@ -287,7 +269,7 @@ export default function Projects() {
   const open = projects.find((p) => p.id === openId) ?? null;
 
   return (
-    <section id="projects" className="relative px-4 py-24 md:px-8 md:py-32" aria-labelledby="projects-title">
+    <section id="projects" className="relative px-4 pt-24 pb-8 md:px-8 md:pt-32 md:pb-10" aria-labelledby="projects-title">
       <div className="mb-12 flex flex-col gap-6 md:mb-16 md:flex-row md:items-end md:justify-between">
         <div>
           <SectionLabel index="03">Selected projects</SectionLabel>

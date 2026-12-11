@@ -14,7 +14,7 @@ import { portrait } from '../../data/assets';
  * in every browser. Drag or arrow keys spin her too.
  */
 
-const SPRITE = { src: portrait, frames: 1, cols: 1, fw: 768, fh: 996 };
+const SPRITE = { src: portrait, frames: 1, cols: 1, fw: 640, fh: 828 };
 const PERSPECTIVE = 1500;
 
 type Ring = {

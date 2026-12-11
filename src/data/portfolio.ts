@@ -6,7 +6,7 @@
  * (github.com/Sushmitadasari/theme_changing_portfolio), adapted for Farhan.
  */
 
-import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage } from './assets';
+import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage, certDae, certDit, certSsc, certNavttc, certAmazone, certSports } from './assets';
 import { cvDataUri } from './cv';
 
 export const profile = {
@@ -308,11 +308,15 @@ export const recognitions: Recognition[] = [
   },
 ];
 
-export type Certification = { issuer: string; name: string; link: string };
+export type Certification = { issuer: string; name: string; image: string };
 
 export const certifications: Certification[] = [
-  { issuer: 'KP BTE Peshawar', name: 'DAE Civil Engineering (2020)', link: 'https://farhan-ullah-portfolio.vercel.app' },
-  { issuer: 'KP BTE Peshawar', name: 'Diploma in Information Technology (2019)', link: 'https://farhan-ullah-portfolio.vercel.app' },
+  { issuer: 'KP BTE Peshawar', name: 'DAE Civil Engineering (2020)', image: certDae },
+  { issuer: 'KP BTE Peshawar', name: 'Diploma in Information Technology (2019)', image: certDit },
+  { issuer: 'BISE Mardan', name: 'Secondary School Certificate (2017)', image: certSsc },
+  { issuer: 'NAVTTC', name: 'NAVTTC Certificate', image: certNavttc },
+  { issuer: 'Amazone Computer Institute', name: 'Computer Certificate', image: certAmazone },
+  { issuer: 'Ansi Degree College', name: 'Sports Certificate', image: certSports },
 ];
 
 export const navItems = [
