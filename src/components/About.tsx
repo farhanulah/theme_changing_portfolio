@@ -92,6 +92,19 @@ export default function About() {
         ))}
       </div>
 
+      <Reveal className="mt-16 md:mt-24">
+        <figure className="overflow-hidden rounded-2xl border border-line bg-surface shadow-2xl">
+          <img
+            src="/img/farhan-skills-banner.svg"
+            alt="Farhan Ullah, Graphic Designer and Computer Operator — Photoshop, Illustrator, Premiere Pro, After Effects, CapCut, Excel, Word, Data Entry, Storekeeper and SAP ERP"
+            width={1600}
+            height={750}
+            loading="lazy"
+            decoding="async"
+            className="block h-auto w-full object-contain"
+          />
+        </figure>
+      </Reveal>
     </section>
   );
 }
