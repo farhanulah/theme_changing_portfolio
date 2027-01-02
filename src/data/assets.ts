@@ -13,3 +13,6 @@ export const certSsc = '/img/cert-ssc.svg';
 export const certNavttc = '/img/cert-navttc.svg';
 export const certAmazone = '/img/cert-amazone.svg';
 export const certSports = '/img/cert-sports.svg';
+export const thumbRoadToPro = '/img/thumb-road-to-pro.svg';
+export const thumbInsaneComeback = '/img/thumb-insane-comeback.svg';
+export const thumb1v5Clutch = '/img/thumb-1v5-clutch.svg';

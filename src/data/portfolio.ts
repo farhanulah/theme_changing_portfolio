@@ -6,7 +6,7 @@
  * (github.com/Sushmitadasari/theme_changing_portfolio), adapted for Farhan.
  */
 
-import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage, logo_newtechniFlat, logo_newtechniMetallic, certDae, certDit, certSsc, certNavttc, certAmazone, certSports } from './assets';
+import { portrait, logo_runera, logo_catCafe, logo_cafeLido, logo_carthage, logo_newtechniFlat, logo_newtechniMetallic, certDae, certDit, certSsc, certNavttc, certAmazone, certSports, thumbRoadToPro, thumbInsaneComeback, thumb1v5Clutch } from './assets';
 
 export const profile = {
   fullName: 'Farhan Ullah',
@@ -124,6 +124,7 @@ export type Project = {
   live?: string;
   image?: string;
   images?: string[];
+  imageCover?: boolean;
   motif: 'scan' | 'flow' | 'tenants';
 };
 
@@ -153,6 +154,34 @@ const logoProject = (
   ],
   image,
   motif: 'scan',
+});
+
+const thumbnailProject = (
+  id: string,
+  index: string,
+  title: string,
+  summary: string,
+  image: string,
+): Project => ({
+  id,
+  index,
+  title,
+  year: '2027',
+  kind: 'Gaming Thumbnail · Concept',
+  summary,
+  stack: ['Adobe Photoshop', 'YouTube Thumbnails', 'Gaming Design'],
+  contribution: [
+    'Concept sample thumbnail created to show gaming and esports thumbnail style — not client work.',
+    'Bold readable type, strong contrast and a clear focal point sized for YouTube at 1280x720.',
+  ],
+  features: ['Concept sample', '1280x720 YouTube size', 'Bold gaming typography'],
+  metrics: [
+    { value: 'Concept', label: 'Sample work' },
+    { value: '2027', label: 'Designed' },
+  ],
+  image,
+  imageCover: true,
+  motif: 'flow',
 });
 
 export const projects: Project[] = [
@@ -210,9 +239,30 @@ export const projects: Project[] = [
     'A sample logo concept for Carthage Lounge, Cricklewood, London.',
     logo_carthage,
   ),
+  thumbnailProject(
+    'road-to-pro-thumbnail',
+    '06',
+    'Road to Pro — Gaming Thumbnail Concept',
+    'Concept sample gaming thumbnail: Road to Pro ranked grind theme with bold type and arena energy.',
+    thumbRoadToPro,
+  ),
+  thumbnailProject(
+    'insane-comeback-thumbnail',
+    '07',
+    'Insane Comeback — Gaming Thumbnail Concept',
+    'Concept sample gaming thumbnail: Insane Comeback theme built for a high-energy esports moment.',
+    thumbInsaneComeback,
+  ),
+  thumbnailProject(
+    '1v5-clutch-thumbnail',
+    '08',
+    '1v5 Clutch — Gaming Thumbnail Concept',
+    'Concept sample gaming thumbnail: 1v5 Clutch theme with dramatic contrast and readable headline.',
+    thumb1v5Clutch,
+  ),
   {
     id: 'goggles-store',
-    index: '06',
+    index: '09',
     title: 'Farhan Goggles Store',
     year: '2026',
     kind: 'Web Store · Live',
@@ -234,7 +284,7 @@ export const projects: Project[] = [
   },
   {
     id: 'visa-agency-suite',
-    index: '07',
+    index: '10',
     title: 'Visa Agency Suite',
     year: '2026',
     kind: 'Desktop Software · Office',

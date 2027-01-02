@@ -60,7 +60,7 @@ function ProjectCard({ p, i, onOpen }: { p: Project; i: number; onOpen: () => vo
             className="group relative block aspect-[16/11] w-full overflow-hidden rounded-[3px] border border-line text-left"
           >
             <div className="absolute inset-0 transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.05]">
-              {p.image ? <img src={p.image} alt={p.title} loading="lazy" decoding="async" className="h-full w-full bg-white object-contain p-6" /> : <ProjectVisual motif={p.motif} cover />}
+              {p.image ? <img src={p.image} alt={p.title} loading="lazy" decoding="async" className={p.imageCover ? 'h-full w-full object-cover' : 'h-full w-full bg-white object-contain p-6'} /> : <ProjectVisual motif={p.motif} cover />}
             </div>
             <motion.div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100" style={{ background: shine }} />
             <motion.div
@@ -193,7 +193,7 @@ function CaseStudy({ p, onClose, onNext }: { p: Project; onClose: () => void; on
               </div>
             ) : (
               <div className="mt-12 aspect-[16/9] overflow-hidden rounded-[3px] border border-line md:aspect-[21/9]">
-                {p.image ? <img src={p.image} alt={p.title} loading="lazy" decoding="async" className="h-full w-full bg-white object-contain p-8" /> : <ProjectVisual motif={p.motif} cover />}
+                {p.image ? <img src={p.image} alt={p.title} loading="lazy" decoding="async" className={p.imageCover ? 'h-full w-full object-cover' : 'h-full w-full bg-white object-contain p-8'} /> : <ProjectVisual motif={p.motif} cover />}
               </div>
             )}
 
